@@ -1,0 +1,10 @@
+python-dotenv
+google-genai
+colorama
+openai
+tqdm
+mss
+rapidocr-openvino
+numpy
+gitingest
+pylint
